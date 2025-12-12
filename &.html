@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="e"></p>
+    <p id="n"></p>
+    <script>
+class Name {
+    constructor(name,year) {
+        this.name = name;
+        this.year = year;
+    }
+    age(){
+let date = new Date();
+return date.getFullYear() - this.year; }
+}
+e = new Name("Ali",2004);
+document.getElementById("e").innerHTML = "My name is "+ e.name + " and I was born in "+ e.year + " and my age is "+ e.age() + ", Like the meme 11+9 = 21" ;
+
+n = new Name("Monika" , 2009);
+    document.getElementById("n").innerHTML = "My name is " + n.name + " and I was born in " + n.year + " and my age is " + n.age() + ", meaning I'm still in school";
+
+
+
+
+
+    </script>
+</body>
+</html>
